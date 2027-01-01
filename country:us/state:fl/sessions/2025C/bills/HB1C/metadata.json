@@ -479,6 +479,9 @@
     "division_id": "ocd-division/country:us/state:fl"
   },
   "_processing": {
-    "logs_latest_update": "2027-01-01T04:27:02Z"
+    "logs_latest_update": "2027-01-01T04:27:02Z",
+    "text_extraction_latest_update": "2027-01-01T04:27:51.984914Z",
+    "text_extraction_from_logs_update": "2027-01-01T04:27:02Z",
+    "text_extraction_from_content_update": ""
   }
 }
